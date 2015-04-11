@@ -1,1 +1,1 @@
-CookbookDocumentation
+[Cookbook Documentation](CookbookDocumentation)
