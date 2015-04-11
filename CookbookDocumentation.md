@@ -1,5 +1,3 @@
-# Recipes #
-
 ## Compound Templating Recipies ##
 [PartitionComponentPresentations](PartitionComponentPresentations)
 [IteratingOverMultivalueEmbeddedFields](IteratingOverMultivalueEmbeddedFields)
