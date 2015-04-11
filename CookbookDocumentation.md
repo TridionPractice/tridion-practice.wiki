@@ -2,63 +2,39 @@
 
 ## Compound Templating Recipies ##
 [PartitionComponentPresentations](PartitionComponentPresentations)
-
-[IteratingOverMultivalueEmbeddedFields](IteratingOverMultivalueEmbeddedFields.md)
-
-[BuiltInFunctionsForUseInHtmlTemplates](BuiltInFunctionsForUseInHtmlTemplates.md)
-
-[TridionUI2012FunctionsForUseInHtmlTemplates](TridionUI2012FunctionsForUseInHtmlTemplates.md)
-
-[LogPropertiesOfItemsInPackage](LogPropertiesOfItemsInPackage.md)
-
-[PassContextFromOneComponentRenderToAnother](PassContextFromOneComponentRenderToAnother.md)
+[IteratingOverMultivalueEmbeddedFields](IteratingOverMultivalueEmbeddedFields)
+[BuiltInFunctionsForUseInHtmlTemplates](BuiltInFunctionsForUseInHtmlTemplates)
+[TridionUI2012FunctionsForUseInHtmlTemplates](TridionUI2012FunctionsForUseInHtmlTemplates)
+[LogPropertiesOfItemsInPackage](LogPropertiesOfItemsInPackage)
+[PassContextFromOneComponentRenderToAnother](PassContextFromOneComponentRenderToAnother)
 
 ## Core Service Recipies ##
-[GetCoreServiceClientWithoutConfigFile](GetCoreServiceClientWithoutConfigFile.md)
+[GetCoreServiceClientWithoutConfigFile](GetCoreServiceClientWithoutConfigFile)
+[GetCoreServiceClientWithConfigFile](GetCoreServiceClientWithConfigFile)
 
-[GetCoreServiceClientWithConfigFile](GetCoreServiceClientWithConfigFile.md)
-
-[GetSchemaForComponentsInGetListXml](GetSchemaForComponentsInGetListXml.md)
-
-[ChangeContentOrMetadata](ChangeContentOrMetadata.md)
-
-[CreatingANewPublication](CreatingANewPublication.md)
-
-[WorkingWithAppData](WorkingWithAppData.md)
-
-[LINQQueries](LINQQueries.md)
-
+[GetSchemaForComponentsInGetListXml](GetSchemaForComponentsInGetListXml)
+[ChangeContentOrMetadata](ChangeContentOrMetadata)
+[CreatingANewPublication](CreatingANewPublication)
+[WorkingWithAppData](WorkingWithAppData)
+[LINQQueries](LINQQueries)
 
 ## Administration Recipies ##
-
-[ProgrammaticallyRestartTridionContentManager](ProgrammaticallyRestartTridionContentManager.md)
-
-[GetTridionInstallPath](GetTridionInstallPath.md)
-
-[CheckVersionsOfContentDeliveryJars](CheckVersionsOfContentDeliveryJars.md)
-
-[ScriptedProvisioningOfTridionContentDelivery](ScriptedProvisioningOfTridionContentDelivery.md)
-
-[UsingSemanticMultimediaSchemas](UsingSemanticMultimediaSchemas.md)
+[ProgrammaticallyRestartTridionContentManager](ProgrammaticallyRestartTridionContentManager)
+[GetTridionInstallPath](GetTridionInstallPath)
+[CheckVersionsOfContentDeliveryJars](CheckVersionsOfContentDeliveryJars)
+[ScriptedProvisioningOfTridionContentDelivery](ScriptedProvisioningOfTridionContentDelivery)
+[UsingSemanticMultimediaSchemas](UsingSemanticMultimediaSchemas)
 
 ## Event Handler Recipies ##
-
-[LogToFileFromEventHandler](LogToFileFromEventHandler.md)
+[LogToFileFromEventHandler](LogToFileFromEventHandler)
 
 ## GUI Extension Recipies ##
-
-[AddingMinimalWcfService](AddingMinimalWcfService.md)
-
-[AnguillaSnippets](AnguillaSnippets.md)
-
-[LoadingAJavaScriptFileForASpecificView](LoadingAJavaScriptFileForASpecificView.md)
+[AddingMinimalWcfService](AddingMinimalWcfService)
+[AnguillaSnippets](AnguillaSnippets)
+[LoadingAJavaScriptFileForASpecificView](LoadingAJavaScriptFileForASpecificView)
 
 ## Developer tools and troubleshooting recipes ##
-
-[TroubleshootBrokerQueryGeneration](TroubleshootBrokerQueryGeneration.md)
-
-[AmbientDataFrameworkTestPage](AmbientDataFrameworkTestPage.md)
-
-[Baconator](Baconator.md)
-
-[CreateTestContent](CreateTestContent.md)
+[TroubleshootBrokerQueryGeneration](TroubleshootBrokerQueryGeneration)
+[AmbientDataFrameworkTestPage](AmbientDataFrameworkTestPage)
+[Baconator](Baconator)
+[CreateTestContent](CreateTestContent)
