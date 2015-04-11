@@ -9,7 +9,6 @@
 ## Core Service Recipies ##
 [GetCoreServiceClientWithoutConfigFile](GetCoreServiceClientWithoutConfigFile)
 [GetCoreServiceClientWithConfigFile](GetCoreServiceClientWithConfigFile)
-
 [GetSchemaForComponentsInGetListXml](GetSchemaForComponentsInGetListXml)
 [ChangeContentOrMetadata](ChangeContentOrMetadata)
 [CreatingANewPublication](CreatingANewPublication)
