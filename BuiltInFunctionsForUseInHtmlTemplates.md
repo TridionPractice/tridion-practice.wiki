@@ -21,110 +21,77 @@ They are all documented in the TOM.NET CHM. You can find them by looking for the
 
 I've run them on a Component with this XML:
 
-<pre>
-<Content xmlns="uuid:4acb40fc-0a11-4c6e-aa28-03f889524613"><br>
-<br>
-<Image xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="tcm:1-98" xlink:title="!Halo3BestSeller"><br>
-<br>
-Unknown end tag for </Image><br>
-<br>
-<br>
-<br>
-<!ItemLink xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="tcm:1-97" xlink:title="Halo3"><br>
-<br>
-Unknown end tag for </ItemLink><br>
-<br>
-<br>
-<br>
-<br>
-<br>
-Unknown end tag for </Content><br>
-<br>
-<br>
-</pre>
+    <Content xmlns="uuid:4acb40fc-0a11-4c6e-aa28-03f889524613"><br>
+      <Image xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="tcm:1-98" xlink:title="!Halo3BestSeller"></Image>
+      <ItemLink xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="tcm:1-97" xlink:title="Halo3"></ItemLink>
+    </Content>
 
 And found the following outputs:
 
-<pre>
-!StringLength(object obj)<br>
-------------------------<br>
-<br>
-!StringLength("fixed value")=11<br>
-!StringLength(Component.Title)=15<br>
-!StringLength(Title)=15<br>
-<br>
-!GetBinaryInfo()<br>
----------------<br>
-<br>
-!GetBinaryInfo()=<br>
-<br>
-!GetFieldMetadata(string fieldName)<br>
-----------------------------------<br>
-<br>
-!GetFieldMetadata("Image")=Name: Image<br>
-Description: Image Width: 250px Height : 250px<br>
-!CustomUrl:<br>
-!MinOccurs: 1<br>
-!MaxOccurs: 1<br>
-<br>
-!GetFieldMetadata("!ItemLink")=!AllowMultimediaLinks: False<br>
-Name: !ItemLink<br>
-Description: !ItemLink<br>
-!CustomUrl:<br>
-!MinOccurs: 1<br>
-!MaxOccurs: 1<br>
-<br>
-!GetFieldMetadata("!NonExistentField")=<br>
-<br>
-<br>
-!GetFieldMetadata(string fieldName, bool isMetaDataField)<br>
---------------------------------------------------------<br>
-<br>
-!GetFieldMetadata("!ItemLink", false)=!AllowMultimediaLinks: False<br>
-Name: !ItemLink<br>
-Description: !ItemLink<br>
-!CustomUrl:<br>
-!MinOccurs: 1<br>
-!MaxOccurs: 1<br>
-<br>
-!GetFieldMetadata("!ItemLink", true)=<br>
-<br>
-<br>
-!SetRenderContextVariable(object name, object value)<br>
----------------------------------------------------<br>
-<br>
-!SetRenderContextVariable("Thanks", "Giving")=<br>
-<br>
-<br>
-!CollectionLength(string expression)<br>
------------------------------------<br>
-<br>
-!CollectionLength("Component")=1<br>
-!CollectionLength("Image")=1<br>
-!CollectionLength("Image.Values")=1<br>
-!CollectionLength("ItemLink.Values")=1<br>
-!CollectionLength("Component.Properties")=0<br>
-</pre>
+    StringLength(object obj)
+    ------------------------
+    StringLength("fixed value")=11
+    StringLength(Component.Title)=15
+    StringLength(Title)=15
 
-I skipped all the RenderCompontentField and RenderComponentPresentation overloads, since those are familiar to most people already.
+    GetBinaryInfo()
+    ---------------
+    GetBinaryInfo()=
 
+    GetFieldMetadata(string fieldName)
+    ----------------------------------
+    GetFieldMetadata("Image")=Name: Image
+    Description: Image Width: 250px Height : 250px
+    CustomUrl: 
+    MinOccurs: 1
+    MaxOccurs: 1
+ 
+    GetFieldMetadata("ItemLink")=AllowMultimediaLinks: False
+     Name: ItemLink Description: ItemLink CustomUrl: 
+     MinOccurs: 1
+     MaxOccurs: 1
+     
+    GetFieldMetadata("NonExistentField")=
+     
+    GetFieldMetadata(string fieldName, bool isMetaDataField)
+    --------------------------------------------------------
+
+    GetFieldMetadata("ItemLink", false)=AllowMultimediaLinks: False
+     Name: ItemLink Description: ItemLink CustomUrl: 
+     MinOccurs: 1
+     MaxOccurs: 1
+     
+    GetFieldMetadata("ItemLink", true)=     
+
+    SetRenderContextVariable(object name, object value)
+    ---------------------------------------------------
+
+    SetRenderContextVariable("Thanks", "Giving")=
+
+    CollectionLength(string expression)
+    -----------------------------------
+    CollectionLength("Component")=1
+    CollectionLength("Image")=1
+    CollectionLength("Image.Values")=1
+    CollectionLength("ItemLink.Values")=1
+    CollectionLength("Component.Properties")=0
+     
+
+I skipped all the RenderComponentField and RenderComponentPresentation overloads, since those are familiar to most people already.
 GetBinaryInfo didn't generate output above, since this was a normal Component. On a multimedia component, it gives:
 
-<pre>
-!GetBinaryInfo()<br>
-------------------<br>
-<br>
-!GetBinaryInfo()=!IsExternal: False<br>
-Filename: haloBestSeller.jpg<br>
-!FileSize: 21838<br>
-!UploadFromFile:<br>
-!MimeType: image/jpeg<br>
-Title: Jpeg image<br>
-!CreationDate: 1/1/0001 12:00:00 AM<br>
-!RevisionDate: 1/1/0001 12:00:00 AM<br>
-!AllowedActions: Edit, View, Delete<br>
-!DeniedActions: None<br>
-!LoadState: !FullyLoaded<br>
-!LoadFlags: None<br>
-!IsEditable: True<br>
-</pre>
+     GetBinaryInfo()
+     ------------------
+    GetBinaryInfo()=IsExternal: False
+     Filename: haloBestSeller.jpg
+     FileSize: 21838
+     UploadFromFile: 
+     MimeType: image/jpeg
+     Title: Jpeg image
+     CreationDate: 1/1/0001 12:00:00 AM
+     RevisionDate: 1/1/0001 12:00:00 AM
+     AllowedActions: Edit, View, Delete
+     DeniedActions: None
+     LoadState: FullyLoaded 
+     LoadFlags: None
+     IsEditable: True
