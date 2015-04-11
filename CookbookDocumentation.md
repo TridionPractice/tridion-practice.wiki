@@ -1,7 +1,7 @@
 # Recipes #
 
 ## Compound Templating Recipies ##
-[PartitionComponentPresentations](PartitionComponentPresentations.md)
+[PartitionComponentPresentations](PartitionComponentPresentations)
 
 [IteratingOverMultivalueEmbeddedFields](IteratingOverMultivalueEmbeddedFields.md)
 
