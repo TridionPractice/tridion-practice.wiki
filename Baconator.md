@@ -2,7 +2,7 @@
 
 I wrote this PowerShell script as I wanted the ability to create lots of Components with random content for test purposes. While searching for "lorem ipsum" alternatives, I came across the meat-flavored [baconipsum.com](http://www.baconipsum.com). So I wrote this script to pull down the generator paragraphs and create article Components based on them.
 
-**Important**: The script requires the [Tridion PowerShell Modules](https://code.google.com/p/tridion-powershell-modules/) available on Google Project.
+**Important**: The script requires the [Tridion PowerShell Modules](https://github.com/pkjaer/tridion-powershell-modules) available on Google Project.
 
 # Details #
 
