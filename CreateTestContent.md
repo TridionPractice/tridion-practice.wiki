@@ -9,11 +9,11 @@ As a cookbook recipe, this is intended to show a possible technique. It is rathe
 
 ## Details ##
 
-The script is written in Powershell, and is available at https://code.google.com/p/tridion-practice/source/browse/CreateTestContent/CreateTestContent.ps1
+The script is written in Powershell, and is available at https://github.com/TridionPractice/tridion-practice/blob/master/CreateTestContent/CreateTestContent.ps1
 
 You will need to import the modules specified in the comment at the top of the script.
 
-You will also need [Tridion.Practice.ChangeContentOrMetadata.dll](https://code.google.com/p/tridion-practice/source/browse/CreateTestContent/Tridion.Practice.ChangeContentOrMetadata.dll) This assembly is a build from the code in the same GIT repository, so you may wish to make your own.
+You will also need [Tridion.Practice.ChangeContentOrMetadata.dll](https://github.com/TridionPractice/tridion-practice/blob/master/CreateTestContent/Tridion.Practice.ChangeContentOrMetadata.dll) This assembly is a build from the code in the same GIT repository, so you may wish to make your own.
 
 ### Setup ###
 The script will read all the schemas in the folder specified in the $systemSchemasFolderURL variable. You should modify this webdav URL to suit your own system.
