@@ -1,18 +1,8 @@
 
 
 
-This utility - in the form of an ASP.NET page - shows you an overview of all of the claims in the Ambient Data Framework as well as their values. It also allows you to filter to quickly find the claims that you care about.
+This utility page shows you an overview of all of the claims in the Ambient Data Framework as well as their values. It also allows you to filter to quickly find the claims that you care about.
 
-Download it by right-clicking on this link: [ClaimStore.aspx](https://tridion-practice.googlecode.com/git/AmbientDataFramework/ClaimStore.aspx)
+There are versions available for both ASP.NET and JSP. Normally, you only need to download the ASPX or JSP file in question - the rest of the files are loaded from online CDNs.
 
-
-
-
----
-
-
-### Screenshot ###
-
-Here is an example of the page in action:
-
-![http://wiki.tridion-practice.googlecode.com/git/images/ClaimStore%20-%20Example%20output.png](http://wiki.tridion-practice.googlecode.com/git/images/ClaimStore%20-%20Example%20output.png)
+If you expect to use the pages without an internet connection, you will need to download the JavaScript and CSS files as well and upload the links within the source of the page.
