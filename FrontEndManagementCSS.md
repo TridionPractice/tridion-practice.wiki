@@ -15,7 +15,7 @@ There are two approaches for managing the CSS for a website in Tridion
 
 ### Context ###
 
-> This approach is often used with a code repository.
+This approach is often used with a code repository.
   * A developer uses WebDav to transfer CSS files from a code repo.
   * CSS is put into Tridion using multimedia schema
   * Default Multimedia Schema is used or a CSS multimedia schema is created
