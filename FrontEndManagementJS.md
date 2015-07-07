@@ -12,12 +12,13 @@ There are two approaches for managing the JavaScript for a website in Tridion
 
   * Multimedia Components
   * JavaScript Schema
-### Context ###
 
-> This approach is often used with a code repository.
+### Context ###
+This approach is often used with a code repository.
   * A developer uses WebDav to transfer JavaScript files from a code repo.
   * JavaScript is put into Tridion using multimedia schema
   * Default Multimedia Schema is used or a JavaScript multimedia schema is created
+
 #### Publishing ####
   * The JavaScript binaries can be published to the web server
   * JavaScript component template can be created, JavaScript components added to a page template for JavaScript, the JavaScript page is published
