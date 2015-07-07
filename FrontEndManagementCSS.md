@@ -12,6 +12,7 @@ There are two approaches for managing the CSS for a website in Tridion
 
   * Multimedia Components
   * CSS Schema
+
 ### Context ###
 
 > This approach is often used with a code repository.
