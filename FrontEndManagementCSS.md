@@ -56,4 +56,4 @@ As web sites increasingly use MVC frameworks, the web application begins to live
 |:---------------------------|:---------|:---------|
 | **Binary File**            |CSS is *kind of* like content, Easy to migrate from code repo, no risk of errors in migration | Cannot edit CSS in Tridion, front-end debugging goes more slowly, CSS doesn't share same life cycle as web application           |
 | **Code Component** | CSS *is* content, can edit CSS in Tridion, front-end debugging goes quickly           | difficult to migrate from code repo, risk of migration errors, CSS doesn't share same life cycle as web application |
-| **External Files ** | CSS separate from Tridion, Easy to migrate from repository, files are placed directly on web server, front-end developers don't need to touch Tridion at all | CSS shares same development life cycle as other code |
+| **External Files** | CSS separate from Tridion, Easy to migrate from repository, files are placed directly on web server, front-end developers don't need to touch Tridion at all | CSS shares same development life cycle as other code |
