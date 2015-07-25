@@ -1,74 +1,8 @@
-
-
-<a href='Hidden comment: 
-Table template
-
-<table border="1">
-<tr><td>Approach
-
-Unknown end tag for &lt;/td&gt;
-
-<td>Pros
-
-Unknown end tag for &lt;/td&gt;
-
-<td>Cons
-
-Unknown end tag for &lt;/td&gt;
-
-
-
-Unknown end tag for &lt;/tr&gt;
-
-
-<tr>
-<td>
-*
-*
-*
-
-
-Unknown end tag for &lt;/td&gt;
-
-
-<td>
-*
-*
-*
-
-
-Unknown end tag for &lt;/td&gt;
-
-
-<td>
-*
-*
-*
-
-
-Unknown end tag for &lt;/td&gt;
-
-
-
-
-Unknown end tag for &lt;/tr&gt;
-
-
-
-
-Unknown end tag for &lt;/table&gt;
-
-
-
-'></a>
-
 # Introduction #
 
 This page describes Tridion practices, approaches, and trade-offs. It's meant to list implementation choices that don't fit actual Design [Patterns](Patterns.md).
 
 # List #
-
-
 
 ## Avoid Hard-Coded TCM IDs ##
 
@@ -90,20 +24,32 @@ This page describes Tridion practices, approaches, and trade-offs. It's meant to
 </li><li>Minor, trivial inconvenience to track IDs down (debug)<br>
 </td>
 </tr>
-</table></li></ul>
+</table>
 
 ## CMS Environment (DTAP) ##
 <table border='1'>
 <tr><td>Approach</td><td>Pros</td><td>Cons</td></tr>
 <tr>
 <td>
-<ul><li>Develop templates and functionality in CMS Dev.<br>
-</li><li>Content Port changes through to Production.<br>
-</li><li>Publish to synchronize CD.</td>
-<td></td>
-<td></td>
+ <ul>
+ <li>Develop templates and functionality in CMS Dev.</li>
+ <li>Content Port changes through to Production.</li>
+ <li>Publish to synchronize CD.</li>
+</td>
+<td>   
+ <ul>
+  <li>Easy maintenance and updates</li>
+  <li>Content Porter-friendly</li>
+  <li>Environment-agnostic approach</li>
+</td>
+<td>
+ <ul>
+  <li>Few cons, but can obscure "sample" code</li>
+  <li>Minor, trivial inconvenience to track IDs down (debug)</li>
+ </ul>
+</td>
 </tr>
-</table></li></ul>
+</table>
 
 
 ## BluePrinting ##
