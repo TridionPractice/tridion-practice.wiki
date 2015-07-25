@@ -142,7 +142,7 @@ Pattern: design as many layers as needed, planning for 5 to 10 years. Implement 
 </li><li>
 </td>
 </tr>
-</table></li></ul>
+</table>
 
 ## Organizational Items ##
 
@@ -161,7 +161,7 @@ Pattern: design as many layers as needed, planning for 5 to 10 years. Implement 
 </li><li>Does not simply map to content types<br>
 </td>
 </tr>
-</table></li></ul>
+</table>
 
 ### Structure Group numbering convention (for navigation and ordering) ###
 <table border='1'>
