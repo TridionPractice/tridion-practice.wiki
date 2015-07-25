@@ -1,6 +1,6 @@
 # Introduction #
 
-This page outlines Tridion design approaches and patterns in the spirit of [Software Design Patterns](http://en.wikipedia.org/wiki/Software_design_pattern). See [Practices](Practices.md) for Tridion implementation recommendations.
+This page outlines Tridion design approaches and patterns in the spirit of [Software Design Patterns](http://en.wikipedia.org/wiki/Software_design_pattern). See [Practices](https://github.com/TridionPractice/tridion-practice/wiki/Practices) for Tridion implementation recommendations.
 
 # List #
 
