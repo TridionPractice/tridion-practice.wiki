@@ -51,7 +51,6 @@ This page describes Tridion practices, approaches, and trade-offs. It's meant to
 </tr>
 </table>
 
-
 ## BluePrinting ##
 
 ### Multiple Publication Layers ###
@@ -84,7 +83,7 @@ Pattern: design as many layers as needed, planning for 5 to 10 years. Implement 
 </li><li>Difficult to implement after-the-fact<br>
 </td>
 </tr>
-</table></li></ul>
+</table>
 
 ## Master (Global) Publication for most Content ##
 <table border='1'>
@@ -101,7 +100,7 @@ Pattern: design as many layers as needed, planning for 5 to 10 years. Implement 
 </li><li>Less applicable for content not meant to ever be shared (Intranet, separate entity, etc)<br>
 </td>
 </tr>
-</table></li></ul>
+</table>
 
 ## Authorization ##
 ### User option trimming via folder permissions ###
@@ -122,7 +121,7 @@ Pattern: design as many layers as needed, planning for 5 to 10 years. Implement 
 </li><li>Hard to test -- Tridion implementors are typically admins and don't experience author permissions regularly (consider browser add-on to create multiple user sessions)<br>
 </td>
 </tr>
-</table></li></ul>
+</table>
 
 
 ## Only setting publication scope on subgroups ##
@@ -178,7 +177,7 @@ Pattern: design as many layers as needed, planning for 5 to 10 years. Implement 
 </li><li>Requires author training<br>
 </td>
 </tr>
-</table></li></ul>
+</table>
 
 ### Components instead of Folder or SG metadata ###
 <table border='1'>
