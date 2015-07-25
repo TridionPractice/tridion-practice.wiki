@@ -45,7 +45,7 @@ You'll also see that we get the basicHttp binding and assume it is in the defaul
 
 **Update**
 
-The code fragment above has been used by many people as a starting point. I now use the fragment below, which is significantly short, but only works when you have access tot he netTcp binding on Tridion 2011 SP1 (or later):
+The code fragment above has been used by many people as a starting point. I now use the fragment below, which is significantly short, but only works when you have access to the netTcp binding on Tridion 2011 SP1 (or later):
 
 ```
 var binding = new NetTcpBinding { 
