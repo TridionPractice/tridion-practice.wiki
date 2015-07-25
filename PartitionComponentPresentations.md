@@ -66,7 +66,7 @@ As you can see, you need to call the partitionCPs method and pass in a list of P
 
 ### The base class ###
 
-The base class code can be viewed [here](https://code.google.com/p/tridion-practice/source/browse/TridionPracticeCookbook/PartitionComponentPresentations.cs)
+The base class code can be viewed [here](https://github.com/TridionPractice/tridion-practice/blob/master/TridionPracticeCookbook/PartitionComponentPresentations.cs)
 
 The partitionCPs method first loops through the PartitionDescriptors and creates the necessary ComponentPresentationLists. (If you prefer, you could create these on demand.) It then loops again, applying the tests as described above. It also adds the components to the package, making it usable as a drop-in replacement for Extract Components From Page.
 Finally it adds generates the ComponentArrays and adds them to the package.
