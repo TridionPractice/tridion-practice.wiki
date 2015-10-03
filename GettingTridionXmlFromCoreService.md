@@ -7,7 +7,7 @@ The CoreService gives us a really nice object model for our Tridion objects, but
 
 It is actually pretty simple - once you know what it takes:
 
-```
+```c#
 SessionAwareCoreServiceClient client = new SessionAwareCoreServiceClient("wsHttp_2011");
 ReadOptions readOptions = new ReadOptions();
 IdentifiableObjectData tridionObject = client.Read("tcm:0-12-1", readOptions);

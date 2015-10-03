@@ -32,7 +32,7 @@ The community extensions offer various useful utilities: we are interested in th
 
 In the following Powershell snippet (to be placed in your $profile), you can see that we first import the extensions, and then define a function that will accept the location of the jar file and extract the build version number.
 
-```
+```posh
 import-module Pscx
 
 function get-tcdBuildVersion($jar){
@@ -49,7 +49,7 @@ function get-tcdBuildVersion($jar){
 
 With this function available in your $profile, you can open a Powershell and navigate to the relevant lib directory and type a command similar to the following:
 
-```
+```posh
 gci cd_*.jar | % {"$($_.Name)`t`t`t$(get-tcdBuildVersion $_)"}
 ```
 
@@ -60,7 +60,7 @@ cd_ambient.jar                   6.1.0.1032
 cd_broker.jar                    6.1.0.348
 cd_cache.jar                     6.1.0.348
 cd_core.jar                      6.1.0.1032
-cd_datalayer.jar                         6.1.0.1032
+cd_datalayer.jar                 6.1.0.1032
 cd_deployer.jar                  6.1.0.348
 cd_dynamic.jar                   6.1.0.1032
 cd_linking.jar                   6.1.0.348
