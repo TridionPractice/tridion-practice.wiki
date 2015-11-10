@@ -20,7 +20,7 @@
 + [GetTridionInstallPath](GetTridionInstallPath)
 + [CheckVersionsOfContentDeliveryJars](CheckVersionsOfContentDeliveryJars)
 + [ScriptedProvisioningOfTridionContentDelivery](ScriptedProvisioningOfTridionContentDelivery)
-+ [UsingSemanticMultimediaSchemas](UsingSemanticMultimediaSchemas) 
++ [Using Semantic Multimedia Schemas](UsingSemanticMultimediaSchemas) 
 + [Creating publication targets from script](Creating publication targets from script)
 
 ## Event Handler Recipies ##
