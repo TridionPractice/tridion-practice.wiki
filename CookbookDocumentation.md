@@ -1,38 +1,38 @@
 ## Compound Templating Recipies ##
-+ [PartitionComponentPresentations](PartitionComponentPresentations)
-+ [IteratingOverMultivalueEmbeddedFields](IteratingOverMultivalueEmbeddedFields)
-+ [BuiltInFunctionsForUseInHtmlTemplates](BuiltInFunctionsForUseInHtmlTemplates)
-+ [TridionUI2012FunctionsForUseInHtmlTemplates](TridionUI2012FunctionsForUseInHtmlTemplates)
-+ [LogPropertiesOfItemsInPackage](LogPropertiesOfItemsInPackage)
-+ [PassContextFromOneComponentRenderToAnother](PassContextFromOneComponentRenderToAnother)
++ [Partition Component Presentations](PartitionComponentPresentations)
++ [Iterating Over Multi-value Embedded Fields](IteratingOverMultivalueEmbeddedFields)
++ [Built In Functions For Use In Html Templates](BuiltInFunctionsForUseInHtmlTemplates)
++ [Tridion UI2012 Functions For Use In Html Templates](TridionUI2012FunctionsForUseInHtmlTemplates)
++ [Log Properties Of Items In Package](LogPropertiesOfItemsInPackage)
++ [Pass Context From One Component Render To Another](PassContextFromOneComponentRenderToAnother)
 
 ## Core Service Recipies ##
-+ [GetCoreServiceClientWithoutConfigFile](GetCoreServiceClientWithoutConfigFile)
-+ [GetCoreServiceClientWithConfigFile](GetCoreServiceClientWithConfigFile)
-+ [GetSchemaForComponentsInGetListXml](GetSchemaForComponentsInGetListXml)
-+ [ChangeContentOrMetadata](ChangeContentOrMetadata)
-+ [CreatingANewPublication](CreatingANewPublication)
-+ [WorkingWithAppData](WorkingWithAppData)
-+ [LINQQueries](LINQQueries)
++ [Get Core Service Client Without Config File](GetCoreServiceClientWithoutConfigFile)
++ [Get Core Service Client With Config File](GetCoreServiceClientWithConfigFile)
++ [Get Schema For Components In GetListXml](GetSchemaForComponentsInGetListXml)
++ [Change Content Or Metadata](ChangeContentOrMetadata)
++ [Creating A New Publication](CreatingANewPublication)
++ [Working With App Data](WorkingWithAppData)
++ [LINQ Queries](LINQQueries)
 
 ## Administration Recipies ##
-+ [ProgrammaticallyRestartTridionContentManager](ProgrammaticallyRestartTridionContentManager)
-+ [GetTridionInstallPath](GetTridionInstallPath)
-+ [CheckVersionsOfContentDeliveryJars](CheckVersionsOfContentDeliveryJars)
-+ [ScriptedProvisioningOfTridionContentDelivery](ScriptedProvisioningOfTridionContentDelivery)
++ [Programmatically Restart Tridion Content Manager](ProgrammaticallyRestartTridionContentManager)
++ [Get Tridion Install Path](GetTridionInstallPath)
++ [Check Versions Of Content Delivery Jars](CheckVersionsOfContentDeliveryJars)
++ [Scripted Provisioning Of Tridion Content Delivery](ScriptedProvisioningOfTridionContentDelivery)
 + [Using Semantic Multimedia Schemas](UsingSemanticMultimediaSchemas) 
 + [Creating publication targets from script](Creating publication targets from script)
 
 ## Event Handler Recipies ##
-+ [LogToFileFromEventHandler](LogToFileFromEventHandler)
++ [Log To File From Event Handler](LogToFileFromEventHandler)
 
 ## GUI Extension Recipies ##
-+ [AddingMinimalWcfService](AddingMinimalWcfService)
-+ [AnguillaSnippets](AnguillaSnippets)
-+ [LoadingAJavaScriptFileForASpecificView](LoadingAJavaScriptFileForASpecificView) 
++ [Adding Minimal WCF Service](AddingMinimalWcfService)
++ [Anguilla Snippets](AnguillaSnippets)
++ [Loading a JavaScript file for a specific view](LoadingAJavaScriptFileForASpecificView) 
 
 ## Developer tools and troubleshooting recipes ##
-+ [TroubleshootBrokerQueryGeneration](TroubleshootBrokerQueryGeneration)
-+ [AmbientDataFrameworkTestPage](AmbientDataFrameworkTestPage)
++ [Troubleshoot Broker Query Generation](TroubleshootBrokerQueryGeneration)
++ [Ambient Data Framework Test Page](AmbientDataFrameworkTestPage)
 + [Baconator](Baconator)
-+ [CreateTestContent](CreateTestContent)
++ [Create Test Content](CreateTestContent)
