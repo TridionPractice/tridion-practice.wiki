@@ -21,7 +21,7 @@
 + [CheckVersionsOfContentDeliveryJars](CheckVersionsOfContentDeliveryJars)
 + [ScriptedProvisioningOfTridionContentDelivery](ScriptedProvisioningOfTridionContentDelivery)
 + [UsingSemanticMultimediaSchemas](UsingSemanticMultimediaSchemas) 
-+ [Set up Publication Targets](SetupPublicationTargets)
++ [Creating publication targets from script](Creating publication targets from script)
 
 ## Event Handler Recipies ##
 + [LogToFileFromEventHandler](LogToFileFromEventHandler)
