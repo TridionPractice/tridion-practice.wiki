@@ -10,8 +10,8 @@ The script loops through the various containers, writes the items to the output,
 
 import-module Tridion-CoreService
 $core = Get-TridionCoreServiceClient
-$layoutpubitems = Get-TridionTreeItems $core $layoutpub
 $layoutpub = $core.Read("tcm:0-4-1",$null)
+$layoutpubitems = Get-TridionTreeItems $core $layoutpub
 $layoutpubitems | % {"`t"*$_.level + $_.title}
 ````
 To be honest, this is a trivial application, but there are many occasions when you can do very useful things starting with a list of the tree in your pipeline. 
