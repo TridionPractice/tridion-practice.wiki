@@ -19,7 +19,7 @@ There are other scripts that set up the Experience Manager preview service, and 
 The whole thing is kicked off from MasterSetup.ps1. In fact, the scripts have quite some parameters in common, so if you are doing it all, it makes sense to have one master script to ensure that the same values get passed to each where this is important.
 
 ## How to ##
-  1. Download the scripts from the [repository](https://code.google.com/p/tridion-practice/source/browse/#git%2FTridionPowershellScripts%2FContentDeliveryProvisioning).
+  1. Download the scripts from the [repository](https://github.com/TridionPractice/tridion-practice/tree/master/TridionPowershellScripts/ContentDeliveryProvisioning).
   1. If necessary, install the modules. For convenience these are also  in the repository under "Useful Modules"
   1. Edit MasterSetup.ps1 to suit your own needs. You'll find most of the default values come from the way I like to have a development box set up. (Folllowing tradition, of course the web site is called visitorsweb.) If you're doing a development box, this might be enough for you. To be honest, if you're doing a real DTAP setup, I'd expect you to customise rather more. Any feedback is welcome, for example, if there's something that should be configurable but isn't.
   1. Run MasterSetup.ps1
