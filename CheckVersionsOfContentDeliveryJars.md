@@ -26,20 +26,16 @@ TCD-release-version: 6.1.0
 
 What we want to do is open the archive, extract the manifest, and grab the TCD-build-version information.
 
-Our script will make use of the Powershell community extensions, available from http://pscx.codeplex.com/, so you will need to download these and install them in your Powershell Modules directory according to the instructions on the site. (Note: The version number appended to the zip file needs to be removed, so that the directory is simply called "Pscx")
-
-The community extensions offer various useful utilities: we are interested in the tools for working with archive files, specifically "expand-archive".
-
-In the following Powershell snippet (to be placed in your $profile), you can see that we first import the extensions, and then define a function that will accept the location of the jar file and extract the build version number.
+In the following Powershell snippet (to be placed in your $profile), you can see that we define a function that will accept the location of the jar file and extract the build version number.
 
 ```posh
-import-module Pscx
+add-type -Assembly System.IO.Compression.FileSystem
 
 function get-tcdBuildVersion($jar){
     $tempDir = "c:\temp\tcdBuildVersionTemp"
-   
     mkdir -force -Path $tempDir | out-null
-    expand-archive -Path $jar -index 1 -OutputPath $tempDir -force
+
+    [IO.Compression.ZipFile]::ExtractToDirectory($jar, $tempDir)
     $manifest = gc "$tempDir\META-INF\MANIFEST.MF"
     $buildVersion = $manifest | ? {$_ -like "TCD-build-version:*"}
     $buildVersion.split(':')[1]
@@ -75,4 +71,4 @@ cd_webservice.jar                        6.1.0.1032
 This output can easily be compared with similar output obtained from your working system.
 
 ## Limitations ##
-Using expand-archive in this way requires that we write the manifest first to disk and then read it in to a variable with get-content. Here we create a temporary directory in C:\temp, but anywhere you have the correct permissions would be suitable. There are potential techniques using .NET framework classes and working with streams, that would eliminate the need for file system access, but these techniques are comparatively complex and probably not worth it.
+As written, the script writes the manifest first to disk and then reads it in to a variable with get-content. Here we create a temporary directory in C:\temp, but anywhere you have the correct permissions would be suitable. There are potential techniques using .NET framework classes and working with streams, that would eliminate the need for file system access, but these techniques are comparatively complex and probably not worth it.
