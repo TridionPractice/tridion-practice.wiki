@@ -16,7 +16,7 @@ Many Tridion users use the default multimedia schema for everything, or they jus
 ### Automatic processing ###
 I've mentioned that different kinds of processing can be dictated by the choice of schema. The most obvious limitation of the semantic multimedia schemas approach is that in a rich text format area, you can link to any multimedia component. This is a prime candidate for a GUI extension to constrain the selection to specific types. (Volunteers - please sign up here!)
 
-The other obvious enhancement is to enforce specific sizes for some kinds of image. This can be done with an Events System assembly, as can be seen in [this example code](https://code.google.com/p/tridion-practice/source/browse/#git%2FImageSizeChecker). This implementation checks the title of the schema to see whether the required size is specified in square brackets. This mechanism is simple to set up, and has the benefit of making the size visible whenever a component is being created. Of course, you could easily use other kinds of metadata or configuration if your needs are different.
+The other obvious enhancement is to enforce specific sizes for some kinds of image. This can be done with an Events System assembly, as can be seen in [this example code](https://github.com/TridionPractice/tridion-practice/tree/master/ImageSizeChecker). This implementation checks the title of the schema to see whether the required size is specified in square brackets. This mechanism is simple to set up, and has the benefit of making the size visible whenever a component is being created. Of course, you could easily use other kinds of metadata or configuration if your needs are different.
 
 Here you can see that a schema with this naming scheme is used:
 
