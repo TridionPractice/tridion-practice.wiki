@@ -11,10 +11,10 @@ Many SDL Tridion implementations use markup and designs from the customer or age
 ## (X)HTML (5) Templates ##
 
   * http://html5boilerplate.com
-  * http://getbootstrap.com/2.3.2/
+  * http://getbootstrap.com/
   * http://freecsstemplates.org
   * http://builtwithbootstrap.com
-  * http://twitter.github.io/bootstrap/examples.html
+  * http://getbootstrap.com/getting-started/#examples
   * http://www.zerotheme.com
   * http://html5up.net
   * http://www.html5xcss3.com
