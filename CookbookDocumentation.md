@@ -22,7 +22,7 @@
 + [Check Versions Of Content Delivery Jars](CheckVersionsOfContentDeliveryJars)
 + [Scripted Provisioning Of Tridion Content Delivery](ScriptedProvisioningOfTridionContentDelivery)
 + [Using Semantic Multimedia Schemas](UsingSemanticMultimediaSchemas) 
-+ [Creating publication targets from script](Creating publication targets from script)
++ [Creating publication targets from script](CreatingPublicationTargetsFromScript)
 
 ## Event Handler Recipies ##
 + [Log To File From Event Handler](LogToFileFromEventHandler)
