@@ -14,7 +14,7 @@
 + [Creating A New Publication](CreatingANewPublication)
 + [Working With App Data](WorkingWithAppData)
 + [LINQ Queries](LINQQueries)
-+ [Recursive walk of Tridion Tree](RecursiveWalkOfTridionTree)
++ [Recursive walk of Tridion Tree](Recursive-walk-of-Tridion-tree)
 
 ## Administration Recipies ##
 + [Programmatically Restart Tridion Content Manager](ProgrammaticallyRestartTridionContentManager)
