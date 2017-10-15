@@ -4,7 +4,7 @@
 
 The Core Service in Tridion 2011 (and up) is a great way to access items in your Tridion system from anywhere. It is both easy to use and exposes a reasonable object model for the various item types. One thing it doesn't do however is to allow you to structured access to the Content and Metadata of Components.
 
-The Fields class below puts a familiar facade over the Content and Metadata properties of a Component (and probably also over the Metadata of other types).
+The Fields class linked to from the **Code** section below puts a familiar facade over the Content and Metadata properties of a Component (and probably also over the Metadata of other types).
 
 ## Examples of usage ##
 
