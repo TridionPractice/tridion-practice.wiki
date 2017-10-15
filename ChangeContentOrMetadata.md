@@ -240,4 +240,4 @@ component.Metadata = fields.ToString();
 
 The code has been moved out of the article body and into the GIT repository:
 
-https://code.google.com/p/tridion-practice/source/browse/ChangeContentOrMetadata/CreateContentOrMetadata/CreateContentOrMetadata.cs
+https://github.com/TridionPractice/tridion-practice/blob/master/ChangeContentOrMetadata/CreateContentOrMetadata/CreateContentOrMetadata.cs
