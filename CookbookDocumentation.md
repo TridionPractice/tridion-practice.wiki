@@ -23,6 +23,7 @@
 + [Scripted Provisioning Of Tridion Content Delivery](ScriptedProvisioningOfTridionContentDelivery)
 + [Using Semantic Multimedia Schemas](UsingSemanticMultimediaSchemas) 
 + [Creating publication targets from script](CreatingPublicationTargetsFromScript)
++ [Compare microservice memory settings with memory use](Compare-microservice-memory-settings-with-memory-use)
 
 ## Event Handler Recipies ##
 + [Log To File From Event Handler](LogToFileFromEventHandler)
