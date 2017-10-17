@@ -21,6 +21,7 @@
 + [Get Tridion Install Path](GetTridionInstallPath)
 + [Check Versions Of Content Delivery Jars](CheckVersionsOfContentDeliveryJars)
 + [Scripted Provisioning Of Tridion Content Delivery (2013)](ScriptedProvisioningOfTridionContentDelivery-(2013))
++ [Scripted Provisioning of Content Delivery microservices (SDL Web 8.5)](Scripted-Provisioning-of-content-delivery-microservices-(SDL-Web-8.5))
 + [Using Semantic Multimedia Schemas](UsingSemanticMultimediaSchemas) 
 + [Creating publication targets from script](CreatingPublicationTargetsFromScript)
 + [Compare microservice memory settings with memory use](Compare-microservice-memory-settings-with-memory-use)
