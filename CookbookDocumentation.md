@@ -20,7 +20,7 @@
 + [Programmatically Restart Tridion Content Manager](ProgrammaticallyRestartTridionContentManager)
 + [Get Tridion Install Path](GetTridionInstallPath)
 + [Check Versions Of Content Delivery Jars](CheckVersionsOfContentDeliveryJars)
-+ [Scripted Provisioning Of Tridion Content Delivery](ScriptedProvisioningOfTridionContentDelivery)
++ [Scripted Provisioning Of Tridion Content Delivery (2013)](ScriptedProvisioningOfTridionContentDelivery-(2013))
 + [Using Semantic Multimedia Schemas](UsingSemanticMultimediaSchemas) 
 + [Creating publication targets from script](CreatingPublicationTargetsFromScript)
 + [Compare microservice memory settings with memory use](Compare-microservice-memory-settings-with-memory-use)
