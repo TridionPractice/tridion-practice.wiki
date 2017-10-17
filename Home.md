@@ -15,6 +15,11 @@ Any new contributors are always welcome. Perhaps you already have some good exam
 
 
 ### What it isn't ###
-It isn't the [Tridion power tools](http://code.google.com/p/tridion-2011-power-tools/) project. There are some great efforts going on over there. Check it out!
+There are many community initiatives based around the Tridion suite: 
 
 If you have a specific Tridion question that you are looking for an answer to, then you could do worse than to take yourself over to [tridion.stackexchange.com](http://tridion.stackexchange.com/)
+
+SDL themselves would like you to take part in [their own community site](https://community.sdl.com/). 
+
+We're happy to link to any other Tridion community initiative. Just get in touch.
+
