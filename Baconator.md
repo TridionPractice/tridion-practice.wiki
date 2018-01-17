@@ -133,7 +133,7 @@ Function Add-BaconArticles
 		$url = "http://www.baconipsum.com/?paras=$numberOfArticles&type=all-meat"
 		
 		Write-Verbose "Fetching bacon from $url..."
-		
+		[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 		$content = (New-Object System.Net.WebClient).DownloadString($url)
 		
 		$index = $content.IndexOf('<div class="entry-content">')
