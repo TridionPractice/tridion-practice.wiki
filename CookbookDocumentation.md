@@ -39,3 +39,4 @@
 + [Ambient Data Framework Test Page](AmbientDataFrameworkTestPage)
 + [Baconator](Baconator)
 + [Create Test Content](CreateTestContent)
++ [Discover Environment Capabilities](DiscoverEnvironmentCapabilities)
