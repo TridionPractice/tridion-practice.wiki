@@ -6,7 +6,7 @@ tool, but this scripted approach using PowerShell gives an alternative with the 
 
 ## Script ## 
 
-You can download the script here: [DiscoverEnvironmentCapabilities.ps1](https://github.com/TridionPractice/tridion-practice/blob/master/TridionPowershellScripts/DiscoverEnvironmentCapabilities.ps1)
+You can download the script here: [DiscoverEnvironmentCapabilities.ps1](https://github.com/TridionPractice/tridion-practice/blob/master/TridionPowershellScripts/Discover-EnvironmentCapabilities.ps1)
 
 ## Running the script ##
 
@@ -18,23 +18,23 @@ If the client Id and secret are still at their default values, you can omit thes
 
 The output looks like this: 
 
-Capability                               Found Service URI                     
-----------                               ----- -----------                     
-PreviewWebServiceCapability              False                                 
-ContentServiceCapability                  True http://cd.local:8081/content.svc
-DeployerCapability                        True http://cd.local:8084/httpupload 
-WebCapability                             True                                 
-AudienceManagerCapability                False                                 
-AudienceManagerSynchronizationCapability False                                 
-SmartTargetManagementCapability          False                                 
-SmartTargetQueryCapability               False                                 
-ContextServiceCapability                  True http://cd.local:8087            
-ContextualImageDeliveryCapability        False                                 
-UGCCommunityServiceCapability            False                                 
-UGCModerationServiceCapability           False                                 
-IQQueryCapability                        False                                 
-IQIndexCapability                        False                                 
-TokenServiceCapability                    True http://cd.local:8082/token.svc  
+| Capability                              | Found | Service URI                      |
+| ----------                              | ----- | -----------                      |
+| PreviewWebServiceCapability             | False |                                  |
+| ContentServiceCapability                |  True | http://cd.local:8081/content.svc |
+| DeployerCapability                      |  True | http://cd.local:8084/httpupload  |
+| WebCapability                           |  True |                                  |
+| AudienceManagerCapability               | False |                                  |
+| AudienceManagerSynchronizationCapability| False |                                  |
+| SmartTargetManagementCapability         | False |                                  |
+| SmartTargetQueryCapability              | False |                                  |
+| ContextServiceCapability                |  True | http://cd.local:8087             |
+| ContextualImageDeliveryCapability       | False |                                  |
+| UGCCommunityServiceCapability           | False |                                  | 
+| UGCModerationServiceCapability          | False |                                  |
+| IQQueryCapability                       | False |                                  |
+| IQIndexCapability                       | False |                                  |
+| TokenServiceCapability                  |  True | http://cd.local:8082/token.svc   |
 
 ## Discussion ## 
 The output shown above comes from a fairly bare-bones Tridion system. As you can see the script reads the possible capabilities from the service metadata
