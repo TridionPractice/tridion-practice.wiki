@@ -14,7 +14,7 @@ From the folder where you have downloaded the script, you can call it like this:
 
 PS > .\Discover-EnvironmentCapabilities.ps1 -discoveryURL http://cd.local:8082/discovery.svc -client_id cduser -client_secret CDUserP@ssw0rd
 
-If the client Id and secret are still at their default values, you can omit these paramaters. 
+If the client Id and secret are still at their default values, you can omit these parameters. 
 
 The output looks like this: 
 
