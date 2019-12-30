@@ -40,3 +40,4 @@
 + [Baconator](Baconator)
 + [Create Test Content](CreateTestContent)
 + [Discover Environment Capabilities](DiscoverEnvironmentCapabilities)
++ [Querying the GraphQL Content service with Powershell](Querying-the-GraphQL-Content-service-with-Powershell)
