@@ -1,10 +1,10 @@
 # Introduction
 This script demonstrates how you can call Tridion's GraphQL Content API from the Windows Powershell. Using this script and modified versions of it, you can query a Content Delivery environment for it's content. This cookbook recipe does not attempt to teach you GraphQL, or the schema which defines the API. There are other resources for that. Here, the goal is simply to show the mechanics of calling the service, and retrieving the data. It is quite possible that you are already familiar with other tools for this, but a little redundancy is no bad thing, and there will undoubtedly be cases where this approach is useful. 
 
-Script#
+# Script
 You can download the script here: [Demo-ContentQueries.ps1](https://github.com/TridionPractice/tridion-practice/blob/master/TridionPowershellScripts/Demo-ContentQueries.ps1)
 
-#Running the script
+# Running the script
 From the folder where you have downloaded the script, you can call it like this:
 
 `PS > .\Demo-ContentQueries.ps1 -discoveryURL http://cd.local:8082/discovery.svc -client_id cduser -client_secret CDUserP@ssw0rd`
