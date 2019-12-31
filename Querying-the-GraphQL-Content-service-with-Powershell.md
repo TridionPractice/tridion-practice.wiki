@@ -20,3 +20,15 @@ The process of establishing an OAuth token is hopefully fairly standard, althoug
 The GraphQL query itself is written as a PowerShell "here-string" which allows for a block of text, line breaks and all. GraphQL seems to be agnostic about readability, and if you throw away all the whitespace, it would still work. For the payload-obsessed, just remember: gzip is your friend.
 
 Once we're in the function  [Query-GraphQLService](https://github.com/TridionPractice/tridion-practice/blob/b1b9976fb2636c8d0ea602d23ccb8159fb2d934b/TridionPowershellScripts/Demo-ContentQueries.ps1#L29) you can see that we go rather rapidly through quite a repertoire of formats. 
+
+The incoming $graphQlQuery parameter is, as defined in the here-string, in graphQL format. In in order to send this to the server, it must be wrapped in a JSON message as described [here](https://graphql.org/learn/serving-over-http/#post-request). As described there, you can also send a pure GraphQL query string if you use the appropriate Content-Type, but sending JSON allows you to easily enhance the script to pass variables if you wish. 
+
+In Powershell, probably the cleanest way to create JSON is to model the data using native Powershell constructs and then pass it through ConvertTo-JSON. That's what we do here, using a hash to represent the JSON object we want: 
+
+`$jsonRequestBody = @{"query"=$graphQlQuery} |ConvertTo-Json`
+
+Filling in the other fields would get you something like this: 
+
+`@{"query"="#Some GraphQL";operationName="GetTheStuff";variables=@{"foo"="bar"}} |ConvertTo-JSON`
+
+All that remains is to set up the necessary headers and send the request. Invoke-RestMethod returns the data, which we then convert to JSON before returning. In a real-world script, you might well skip the JSON conversion and process the data directly, but if you just want readable output, JSON is fine. ConvertTo-JSON's Depth parameter needs to be set higher than its default value of 2, or you won't get the result you are expecting. 
