@@ -78,7 +78,7 @@ Pattern: design as many layers as needed, planning for 5 to 10 years. Implement 
 </li><li>Reduce maintenance costs<br>
 </td>
 <td>
-</li><li>Percieved inflexibility<br>
+</li><li>Perceived inflexibility<br>
 </li><li>Requires appropriate security model<br>
 </li><li>Difficult to implement after-the-fact<br>
 </td>
