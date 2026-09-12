@@ -42,4 +42,4 @@ The output shown above comes from a fairly bare-bones Tridion system. As you can
 the Found column, and where relevant, a URI for the capability's service endpoint. 
 
 Writing this kind of script is made easier by examining the metadata directly with a tool like Postman or Insomnia. There's a lot more information available
-than just the capabilties. 
+than just the capabilities. 
